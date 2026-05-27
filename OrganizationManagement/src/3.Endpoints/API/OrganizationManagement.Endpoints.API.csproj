@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Padin.Extensions.Authorization.Abstractions" />
+    <PackageReference Include="Padin.Extensions.Caching.Distributed.Sql" />
+    <PackageReference Include="Padin.Extensions.Caching.InMemory" />
+    <PackageReference Include="Padin.Extensions.Events.PollingPublisher" />
+    <PackageReference Include="Padin.Extensions.Events.PollingPublisher.Dal.Dapper" />
+    <PackageReference Include="Padin.Extensions.MessageBus.RabbitMQ" />
+    <PackageReference Include="Padin.Extensions.MessageBus.MessageInbox" />
+    <PackageReference Include="Padin.Extensions.MessageBus.MessageInbox.Dal.Dapper" />
+    <PackageReference Include="Padin.Extensions.ObjectMappers.AutoMapper" />
+    <PackageReference Include="Padin.Extensions.Serializers.Microsoft" />
+    <PackageReference Include="Padin.Extensions.Translations.Parrot" />
+    <PackageReference Include="Padin.Extensions.UsersManagement" />
+    <PackageReference Include="Padin.Utilities.SoftwarePartDetector" />
+    <PackageReference Include="Padin.Utilities.SerilogRegistration" />
+    <PackageReference Include="Padin.EndPoints.Web" />
+    <PackageReference Include="Padin.Extensions.DynamicSettings.Abstractions" />
+    <PackageReference Include="Padin.Extensions.DynamicSettings.EFCore" />
+    <PackageReference Include="Padin.Extensions.DynamicSettings" />
+    <PackageReference Include="Padin.Extensions.DynamicSettings.AspNetCore" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\1.Core\ApplicationService\OrganizationManagement.Core.ApplicationService.csproj" />
+    <ProjectReference Include="..\..\2.Infra\Data\Sql.Commands\OrganizationManagement.Infra.Data.Sql.Commands.csproj" />
+    <ProjectReference Include="..\..\2.Infra\Data\Sql.Queries\OrganizationManagement.Infra.Data.Sql.Queries.csproj" />
+  </ItemGroup>
+</Project>

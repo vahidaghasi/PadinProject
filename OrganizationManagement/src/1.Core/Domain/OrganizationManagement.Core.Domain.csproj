@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="Padin.Core.Domain" />
+    <PackageReference Include="Padin.Core.Domain.Toolkits" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Resources\OrganizationManagement.Core.Resources.csproj" />
+  </ItemGroup>
+</Project>

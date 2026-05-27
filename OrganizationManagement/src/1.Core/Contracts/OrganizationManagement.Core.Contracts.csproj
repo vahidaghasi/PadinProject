@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="Padin.Core.Contracts" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Domain\OrganizationManagement.Core.Domain.csproj" />
+    <ProjectReference Include="..\RequestResponse\OrganizationManagement.Core.RequestResponse.csproj" />
+  </ItemGroup>
+</Project>

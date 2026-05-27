@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="Padin.Extensions.Events.Outbox.Dal.EF" />
+    <PackageReference Include="Padin.Infra.Data.Sql.Commands" />
+    <PackageReference Include="Padin.Extensions.DynamicSettings.EFCore" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\1.Core\Contracts\OrganizationManagement.Core.Contracts.csproj" />
+  </ItemGroup>
+</Project>

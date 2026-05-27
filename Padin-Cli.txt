@@ -1,0 +1,4 @@
+dotnet new install Padin.Solution.Templates --force
+
+dotnet tool install --global Padin.Cli
+dotnet tool update --global Padin.Cli

@@ -1,0 +1,10 @@
+<Project>
+  <PropertyGroup>
+    <Company>Padin</Company>
+    <Authors>Padin</Authors>
+    <Product>Padin Module</Product>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+</Project>

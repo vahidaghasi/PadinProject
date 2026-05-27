@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="Padin.Core.ApplicationServices" />
+    <PackageReference Include="Padin.Core.Domain.Toolkits" />
+    <PackageReference Include="Padin.Extensions.DynamicSettings.Abstractions" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Contracts\OrganizationManagement.Core.Contracts.csproj" />
+  </ItemGroup>
+</Project>

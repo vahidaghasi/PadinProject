@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="Padin.Extensions.ObjectMappers.AutoMapper" />
+    <PackageReference Include="Padin.Infra.Data.Sql.Queries" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\1.Core\Contracts\OrganizationManagement.Core.Contracts.csproj" />
+  </ItemGroup>
+</Project>

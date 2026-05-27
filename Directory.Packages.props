@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project>
+
+  <PropertyGroup>
+      <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
+    <PadinExtensionsVersion>1.2.6</PadinExtensionsVersion>
+	<FDExtentionsVersion>1.2.7</FDExtentionsVersion>
+    <PadinFrameworkVersion>1.2.7</PadinFrameworkVersion>
+	<PadinDynamicSettingsVersion>1.2.6</PadinDynamicSettingsVersion>
+  </PropertyGroup>
+  <ItemGroup Label="Padin - Web and Endpoints">
+    <PackageVersion Include="Padin.EndPoints.Web" Version="$(PadinFrameworkVersion)" />
+    <PackageVersion Include="Padin.Utilities.Auth.ApiAuthentication" Version="1.2.8" />
+  </ItemGroup>
+  <ItemGroup Label="Padin - Core">
+	<PackageVersion Include="Padin.Utilities" Version="$(PadinFrameworkVersion)" />
+    <PackageVersion Include="Padin.Core.ApplicationServices" Version="$(PadinFrameworkVersion)" />
+    <PackageVersion Include="Padin.Core.Contracts" Version="$(PadinFrameworkVersion)" />
+    <PackageVersion Include="Padin.Core.Domain" Version="$(PadinFrameworkVersion)" />
+    <PackageVersion Include="Padin.Core.Domain.Toolkits" Version="$(PadinFrameworkVersion)" />
+    <PackageVersion Include="Padin.Core.RequestResponse" Version="$(PadinFrameworkVersion)" />
+  </ItemGroup>
+  <ItemGroup Label="Padin - Infrastructure">
+    <PackageVersion Include="Padin.Infra.Data.Sql.Commands" Version="$(PadinFrameworkVersion)" />
+    <PackageVersion Include="Padin.Infra.Data.Sql.Queries" Version="$(PadinFrameworkVersion)" />
+  </ItemGroup>
+  <ItemGroup Label="Padin - Extension Abstractions">
+    <PackageVersion Include="Padin.Extensions.Authorization.Abstractions" Version="$(PadinExtensionsVersion)" />
+    <PackageVersion Include="Padin.Extensions.AuthorizationMetadata.Abstractions" Version="$(PadinExtensionsVersion)" />
+    <PackageVersion Include="Padin.Extensions.Caching.Abstractions" Version="$(PadinExtensionsVersion)" />
+    <PackageVersion Include="Padin.Extensions.Captcha.Abstractions" Version="$(PadinExtensionsVersion)" />
+    <PackageVersion Include="Padin.Extensions.ChangeDataLog.Abstractions" Version="$(PadinExtensionsVersion)" />
+    <PackageVersion Include="Padin.Extensions.DependencyInjection.Abstractions" Version="$(PadinExtensionsVersion)" />
+    <PackageVersion Include="Padin.Extensions.DynamicSettings.Abstractions" Version="$(PadinExtensionsVersion)" />
+    <PackageVersion Include="Padin.Extensions.Events.Abstractions" Version="$(PadinExtensionsVersion)" />
+    <PackageVersion Include="Padin.Extensions.Logger.Abstractions" Version="$(PadinExtensionsVersion)" />
+    <PackageVersion Include="Padin.Extensions.MessageBus.Abstractions" Version="$(PadinExtensionsVersion)" />
+    <PackageVersion Include="Padin.Extensions.ObjectMappers.Abstractions" Version="$(PadinExtensionsVersion)" />
+    <PackageVersion Include="Padin.Extensions.Serializers.Abstractions" Version="$(PadinExtensionsVersion)" />
+    <PackageVersion Include="Padin.Extensions.Translations.Abstractions" Version="$(PadinExtensionsVersion)" />
+    <PackageVersion Include="Padin.Extensions.UsersManagement.Abstractions" Version="$(PadinExtensionsVersion)" />
+  </ItemGroup>
+  <ItemGroup Label="Padin - Extension Implementations">
+    <PackageVersion Include="Padin.Extensions.Authorization" Version="$(PadinExtensionsVersion)" />
+    <PackageVersion Include="Padin.Extensions.AuthorizationMetadata.ResourceRegistration" Version="$(PadinExtensionsVersion)" />
+    <PackageVersion Include="Padin.Extensions.Caching.Distributed.Sql" Version="$(PadinExtensionsVersion)" />
+    <PackageVersion Include="Padin.Extensions.Caching.InMemory" Version="$(PadinExtensionsVersion)" />
+    <PackageVersion Include="Padin.Extensions.Captcha.DNTCaptcha" Version="$(PadinExtensionsVersion)" />
+    <PackageVersion Include="Padin.Extensions.Events.Outbox.Dal.EF" Version="$(FDExtentionsVersion)" />
+    <PackageVersion Include="Padin.Extensions.Events.PollingPublisher" Version="$(FDExtentionsVersion)" />
+    <PackageVersion Include="Padin.Extensions.Events.PollingPublisher.Dal.Dapper" Version="$(FDExtentionsVersion)" />
+    <PackageVersion Include="Padin.Extensions.MessageBus.MessageInbox" Version="$(PadinExtensionsVersion)" />
+    <PackageVersion Include="Padin.Extensions.MessageBus.MessageInbox.Dal.Dapper" Version="$(PadinExtensionsVersion)" />
+    <PackageVersion Include="Padin.Extensions.MessageBus.RabbitMQ" Version="$(PadinExtensionsVersion)" />
+    <PackageVersion Include="Padin.Extensions.ObjectMappers.AutoMapper" Version="$(PadinExtensionsVersion)" />
+    <PackageVersion Include="Padin.Extensions.Serializers.Microsoft" Version="$(PadinExtensionsVersion)" />
+    <PackageVersion Include="Padin.Extensions.Serializers.NewtonSoft" Version="$(PadinExtensionsVersion)" />
+    <PackageVersion Include="Padin.Extensions.Translations.Parrot" Version="$(PadinExtensionsVersion)" />
+    <PackageVersion Include="Padin.Extensions.UsersManagement" Version="$(PadinExtensionsVersion)" />
+  </ItemGroup>
+  <ItemGroup Label="Padin - Dynamic Settings">
+    <PackageVersion Include="Padin.Extensions.DynamicSettings" Version="$(PadinDynamicSettingsVersion)" />
+    <PackageVersion Include="Padin.Extensions.DynamicSettings.AspNetCore" Version="$(PadinDynamicSettingsVersion)" />
+    <PackageVersion Include="Padin.Extensions.DynamicSettings.Core" Version="$(PadinDynamicSettingsVersion)" />
+    <PackageVersion Include="Padin.Extensions.DynamicSettings.Data" Version="$(PadinDynamicSettingsVersion)" />
+    <PackageVersion Include="Padin.Extensions.DynamicSettings.EFCore" Version="$(PadinDynamicSettingsVersion)" />
+    <PackageVersion Include="Padin.Extensions.DynamicSettings.Configuration" Version="$(PadinDynamicSettingsVersion)" />
+  </ItemGroup>
+  <ItemGroup Label="Padin - Utilities">
+   
+    <PackageVersion Include="Padin.Utilities.ScalarRegistration" Version="$(PadinExtensionsVersion)" />
+    <PackageVersion Include="Padin.Utilities.SerilogRegistration" Version="$(PadinExtensionsVersion)" />
+    <PackageVersion Include="Padin.Utilities.SoftwarePartDetector" Version="$(PadinExtensionsVersion)" />
+    <PackageVersion Include="Padin.Utilities.SwaggerRegistration" Version="1.2.8" />
+  </ItemGroup>
+
+  <ItemGroup Label="Padin AspNet.Data">
+    <PackageVersion Include="Padin.AspNet.Data" Version="$(PadinExtensionsVersion)" />
+  </ItemGroup>
+  <ItemGroup Label="Microsoft - ASP.NET Core">
+    <PackageVersion Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.7" />
+    <PackageVersion Include="Microsoft.AspNetCore.Authentication.OpenIdConnect" Version="10.0.7" />
+    <PackageVersion Include="Microsoft.AspNetCore.Mvc.Core" Version="2.3.9" />
+    <PackageVersion Include="Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation" Version="10.0.7" />
+    <PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="10.0.7" />
+  </ItemGroup>
+  <ItemGroup Label="Microsoft - Entity Framework Core">
+    <PackageVersion Include="Microsoft.EntityFrameworkCore" Version="10.0.7" />
+    <PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.7" />
+    <PackageVersion Include="Microsoft.EntityFrameworkCore.Relational" Version="10.0.7" />
+    <PackageVersion Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.7" />
+    <PackageVersion Include="Microsoft.EntityFrameworkCore.Tools" Version="10.0.7" />
+  </ItemGroup>
+  <ItemGroup Label="Microsoft - Extensions">
+    <PackageVersion Include="Microsoft.Extensions.Caching.Abstractions" Version="10.0.7" />
+    <PackageVersion Include="Microsoft.Extensions.Caching.Memory" Version="10.0.7" />
+    <PackageVersion Include="Microsoft.Extensions.Caching.SqlServer" Version="10.0.7" />
+    <PackageVersion Include="Microsoft.Extensions.Caching.StackExchangeRedis" Version="10.0.7" />
+    <PackageVersion Include="Microsoft.Extensions.Configuration" Version="10.0.7" />
+    <PackageVersion Include="Microsoft.Extensions.Configuration.Abstractions" Version="10.0.7" />
+    <PackageVersion Include="Microsoft.Extensions.Configuration.Binder" Version="10.0.7" />
+    <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="10.0.7" />
+    <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.7" />
+    <PackageVersion Include="Microsoft.Extensions.DependencyModel" Version="10.0.7" />
+    <PackageVersion Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.7" />
+    <PackageVersion Include="Microsoft.Extensions.Http" Version="10.0.7" />
+    <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.7" />
+    <PackageVersion Include="Microsoft.Extensions.Options" Version="10.0.7" />
+    <PackageVersion Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="10.0.7" />
+  </ItemGroup>
+  <ItemGroup Label="Microsoft - Data Providers">
+    <PackageVersion Include="Microsoft.Data.SqlClient" Version="7.0.1" />
+  </ItemGroup>
+  <ItemGroup Label="Microsoft - Identity and Tokens">
+    <PackageVersion Include="System.IdentityModel.Tokens.Jwt" Version="8.16.0" />
+  </ItemGroup>
+  <ItemGroup Label="Microsoft - Build and Tooling">
+    <PackageVersion Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.21.0" />
+  </ItemGroup>
+  <ItemGroup Label="Observability - OpenTelemetry">
+    <PackageVersion Include="OpenTelemetry.Exporter.Console" Version="1.15.3" />
+    <PackageVersion Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.15.3" />
+    <PackageVersion Include="OpenTelemetry.Exporter.Prometheus.AspNetCore" Version="1.15.3-beta.1" />
+    <PackageVersion Include="OpenTelemetry.Extensions.Hosting" Version="1.15.3" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.AspNetCore" Version="1.15.2" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.EntityFrameworkCore" Version="1.15.1-beta.1" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.Http" Version="1.15.1" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.Runtime" Version="1.15.1" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.SqlClient" Version="1.15.2" />
+  </ItemGroup>
+  <ItemGroup Label="External - Data Access">
+    <PackageVersion Include="AuroraScienceHub.Framework.EntityFramework.NpgSql" Version="10.0.5" />
+    <PackageVersion Include="Dapper" Version="2.1.72" />
+    <PackageVersion Include="Npgsql" Version="10.0.2" />
+    <PackageVersion Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.1" />
+  </ItemGroup>
+  <ItemGroup Label="External - Messaging">
+    <PackageVersion Include="RabbitMQ.Client" Version="7.2.1" />
+  </ItemGroup>
+  <ItemGroup Label="External - Mapping, Validation, and Architecture Testing">
+    <PackageVersion Include="AutoMapper" Version="16.1.1" />
+    <PackageVersion Include="FluentValidation" Version="12.1.1" />
+    <PackageVersion Include="FluentValidation.DependencyInjectionExtensions" Version="12.1.1" />
+    <PackageVersion Include="NetArchTest.Rules" Version="1.3.2" />
+    <PackageVersion Include="Scrutor" Version="7.0.0" />
+  </ItemGroup>
+  <ItemGroup Label="External - API Documentation and Identity">
+    <PackageVersion Include="IdentityModel" Version="7.0.0" />
+    <PackageVersion Include="IdentityModel.AspNetCore.OAuth2Introspection" Version="6.2.0" />
+    <PackageVersion Include="Scalar.AspNetCore" Version="2.14.11" />
+    <PackageVersion Include="Swashbuckle.AspNetCore" Version="10.1.7" />
+  </ItemGroup>
+  <ItemGroup Label="External - Office and Files">
+    <PackageVersion Include="EPPlus" Version="8.5.4" />
+  </ItemGroup>
+  <ItemGroup Label="External - Serialization">
+    <PackageVersion Include="Newtonsoft.Json" Version="13.0.4" />
+  </ItemGroup>
+  <ItemGroup Label="External - Logging">
+    <PackageVersion Include="Serilog" Version="4.3.1" />
+    <PackageVersion Include="Serilog.AspNetCore" Version="10.0.0" />
+    <PackageVersion Include="Serilog.Enrichers.Span" Version="3.1.0" />
+    <PackageVersion Include="Serilog.Exceptions" Version="8.4.0" />
+    <PackageVersion Include="Serilog.Sinks.Elasticsearch" Version="10.0.0" />
+    <PackageVersion Include="Serilog.Sinks.File" Version="7.0.0" />
+    <PackageVersion Include="Serilog.Sinks.MSSqlServer" Version="9.0.3" />
+    <PackageVersion Include="Serilog.Sinks.Seq" Version="9.0.0" />
+  </ItemGroup>
+  <ItemGroup Label="External - Security and CAPTCHA">
+    <PackageVersion Include="DNTCaptcha.Core" Version="5.3.2" />
+    <PackageVersion Include="NETCore.Encrypt" Version="2.1.1" />
+    <PackageVersion Include="SixLabors.ImageSharp" Version="3.1.12" />
+  </ItemGroup>
+  <ItemGroup Label="Testing">
+    <PackageVersion Include="coverlet.collector" Version="6.0.4" />
+    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageVersion Include="Moq" Version="4.20.72" />
+    <PackageVersion Include="xunit" Version="2.9.3" />
+    <PackageVersion Include="xunit.runner.visualstudio" Version="3.1.4" />
+  </ItemGroup>
+</Project>
